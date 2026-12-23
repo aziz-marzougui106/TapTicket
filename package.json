@@ -1,0 +1,26 @@
+{
+  "name": "tapticket",
+  "version": "0.2.0",
+  "description": "No-app, no-account queue tickets: tap an NFC tag, get a ticket in the browser.",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/cell.js",
+    "router": "node src/router.js",
+    "dev": "INSECURE_HTTP=1 STAFF_SECRET=local-development-only node src/cell.js",
+    "staff-password": "node src/staff-password.js",
+    "test": "node --test --experimental-test-coverage --test-coverage-include='src/**' --test-coverage-lines=95 --test-coverage-branches=90 --test-coverage-functions=95 'test/*.test.js'",
+    "test:mutation": "node test/mutation.js",
+    "bench": "node bench/load.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.3.0"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "cells": {
+    "cell-a": "http://127.0.0.1:3001",
+    "cell-b": "http://127.0.0.1:3002"
+  },
+  "branches": {
+    "branch-001": "cell-a",
+    "branch-002": "cell-b"
+  }
+}
