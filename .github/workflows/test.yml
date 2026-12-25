@@ -13,4 +13,9 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run test:mutation
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
       - run: docker build -t tapticket .
